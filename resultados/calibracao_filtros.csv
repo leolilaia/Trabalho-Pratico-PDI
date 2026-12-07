@@ -1,0 +1,23 @@
+﻿Filtro,Parâmetros,SSIM médio,PSNR médio (dB),
+Média,ksize=3,0.7858,28.70,
+Média,ksize=5,0.8718,28.31,
+Média,ksize=7,0.8812,27.47,← maior SSIM
+Média,ksize=9,0.8720,26.66,
+Non-Local Means,"h=10, template=7, busca=21",0.8038,26.64,
+Non-Local Means,"h=12, template=7, busca=21",0.8585,28.31,
+Non-Local Means,"h=15, template=7, busca=21",0.9251,30.01,
+Non-Local Means,"h=18, template=7, busca=21",0.9354,30.32,← maior SSIM
+Non-Local Means,"h=20, template=7, busca=21",0.9347,30.29,
+Non-Local Means,"h=25, template=7, busca=21",0.9295,30.02,
+Difusão anisotrópica,"iteracoes=10, kappa=20, gamma=0.2",0.7530,27.97,
+Difusão anisotrópica,"iteracoes=10, kappa=30, gamma=0.2",0.9008,29.52,
+Difusão anisotrópica,"iteracoes=10, kappa=40, gamma=0.2",0.9151,29.54,
+Difusão anisotrópica,"iteracoes=15, kappa=20, gamma=0.2",0.8071,28.50,
+Difusão anisotrópica,"iteracoes=15, kappa=30, gamma=0.2",0.9149,29.47,
+Difusão anisotrópica,"iteracoes=15, kappa=40, gamma=0.2",0.9176,29.25,← maior SSIM
+Difusão anisotrópica,"iteracoes=20, kappa=20, gamma=0.2",0.8324,28.70,
+Difusão anisotrópica,"iteracoes=20, kappa=30, gamma=0.2",0.9172,29.34,
+Difusão anisotrópica,"iteracoes=20, kappa=40, gamma=0.2",0.9151,28.98,
+Difusão anisotrópica,"iteracoes=30, kappa=20, gamma=0.2",0.8541,28.81,
+Difusão anisotrópica,"iteracoes=30, kappa=30, gamma=0.2",0.9153,29.08,
+Difusão anisotrópica,"iteracoes=30, kappa=40, gamma=0.2",0.9085,28.55,

@@ -1,0 +1,4 @@
+﻿Combinação,Como no teste (%),Girada 90° (%),Girada 180° (%),Espelhada (%),Sem ruído (%)
+HOG + SVM,98.9,18.7,91.2,50.5,98.9
+Hu + SVM,100.0,100.0,100.0,100.0,100.0
+LBP + SVM,85.7,84.6,85.7,85.7,18.7

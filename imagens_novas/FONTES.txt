@@ -1,0 +1,39 @@
+IMAGENS NOVAS (seção 4) – ORIGEM E LICENÇAS
+===========================================
+
+As imagens desta pasta vêm do Wikimedia Commons. Elas NÃO fazem parte da base Flavia e não foram
+usadas no treino nem no ajuste do StandardScaler. A pipeline classifica todas elas no fim da execução
+(figura resultados/classificacao_imagem_nova.png), e cada uma também pode ser classificada sozinha com:
+    .venv/bin/python pipeline_pdi.py --classificar imagens_novas/Ginkgo_biloba_1.jpg
+
+As licenças Creative Commons exigem crédito ao autor, link para a licença e a indicação de alterações.
+Para reutilizar, cite como indicado abaixo (por exemplo, na legenda da figura no relatório).
+
+
+Ginkgo_biloba_1.jpg
+  Original:  "Ginkgo biloba scanned leaf.jpg" (2564×2650 px, folha escaneada)
+  Autor:     Andrew Butko
+  Licença:   CC BY-SA 3.0 – https://creativecommons.org/licenses/by-sa/3.0/
+  Página:    https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_scanned_leaf.jpg
+  Alteração: nenhuma (arquivo original)
+
+Ginkgo_biloba_2.jpg
+  Original:  "Autumn Ginkgo Leaf.jpg" (1552×1944 px, folha de outono)
+  Autor:     Ninjatacoshell
+  Licença:   CC BY-SA 3.0 – https://creativecommons.org/licenses/by-sa/3.0/
+  Página:    https://commons.wikimedia.org/wiki/File:Autumn_Ginkgo_Leaf.jpg
+  Alteração: nenhuma (arquivo original)
+
+Acer_palmatum_1.png e Acer_palmatum_2.png
+  Original:  "Acer-palmatum-ssp.jpg" (566×157 px, quatro folhas de variedades de Acer palmatum lado a lado)
+  Autor:     Abrahami
+  Licença:   CC BY-SA 2.5 – https://creativecommons.org/licenses/by-sa/2.5/
+  Página:    https://commons.wikimedia.org/wiki/File:Acer-palmatum-ssp.jpg
+  Alteração: recorte da 2ª folha (verde) e da 3ª folha (vermelho-escura) da imagem original, com margem
+             branca de 12 px, salvos em PNG. Os recortes ficam sob a mesma licença (CC BY-SA 2.5).
+
+
+Sugestão de crédito para o relatório:
+  Imagens externas obtidas no Wikimedia Commons: "Ginkgo biloba scanned leaf.jpg", de Andrew Butko
+  (CC BY-SA 3.0); "Autumn Ginkgo Leaf.jpg", de Ninjatacoshell (CC BY-SA 3.0); "Acer-palmatum-ssp.jpg",
+  de Abrahami (CC BY-SA 2.5), recortada.

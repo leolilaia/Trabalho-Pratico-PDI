@@ -1,0 +1,25 @@
+AMOSTRAS DA BASE FLAVIA (3 imagens de cada espécie usada no trabalho)
+
+A base completa não está incluída. Para rodar a pipeline:
+  1. Baixe a base (cerca de 966 MB):
+     https://sourceforge.net/projects/flavia/files/Leaf%20Image%20Dataset/1.0/Leaves.tar.bz2/download
+     Página do projeto: http://flavia.sourceforge.net
+  2. Extraia as imagens (1001.jpg ... 3621.jpg) na pasta dados/flavia/, ao lado do pipeline_pdi.py.
+  3. Instale as bibliotecas (na pasta do projeto: pip install -r requirements.txt, de preferência num
+     ambiente virtual) e rode a pipeline (instruções no comentário do topo do pipeline_pdi.py).
+
+Espécies e faixas de arquivos usadas (tabela do site da Flavia):
+  Ginkgo biloba          2424–2485   62 imagens
+  Acer palmatum          1268–1323   56 imagens
+  Nerium oleander        2547–2612   66 imagens
+  Lagerstroemia indica   2486–2546   61 imagens
+  Citrus reticulata      3566–3621   56 imagens
+
+Referência da base:
+  S. G. Wu, F. S. Bao, E. Y. Xu, Y.-X. Wang, Y.-F. Chang e Q.-L. Xiang, "A Leaf Recognition Algorithm for
+  Plant Classification Using Probabilistic Neural Network", IEEE 7th International Symposium on Signal
+  Processing and Information Technology (ISSPIT), 2007.
+
+Para conferir que o modelo salvo funciona sem baixar a base (estas amostras fazem parte da base, então
+servem só para testar o comando, não como "imagem nova"):
+  python pipeline_pdi.py --classificar amostras/Citrus_reticulata/3593.jpg

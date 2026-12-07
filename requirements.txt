@@ -1,0 +1,9 @@
+# Bibliotecas do trabalho, nas versões testadas (Python 3.14.7).
+# Instalação (macOS/Linux):  python3 -m venv .venv  e depois  .venv/bin/pip install -r requirements.txt
+# O modelo salvo (modelo/modelo_final.joblib) foi gerado com scikit-learn 1.9.1.
+numpy==2.5.5
+opencv-python==5.1.0.95
+scikit-image==0.26.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+joblib==1.6.0

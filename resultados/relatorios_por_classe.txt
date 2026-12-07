@@ -1,0 +1,117 @@
+=== HOG + SVM ===
+                      precision    recall  f1-score   support
+
+       Ginkgo biloba      1.000     1.000     1.000        19
+       Acer palmatum      0.944     1.000     0.971        17
+     Nerium oleander      1.000     1.000     1.000        20
+Lagerstroemia indica      1.000     1.000     1.000        18
+   Citrus reticulata      1.000     0.941     0.970        17
+
+            accuracy                          0.989        91
+           macro avg      0.989     0.988     0.988        91
+        weighted avg      0.990     0.989     0.989        91
+
+=== HOG + Naive Bayes ===
+                      precision    recall  f1-score   support
+
+       Ginkgo biloba      1.000     0.895     0.944        19
+       Acer palmatum      0.708     1.000     0.829        17
+     Nerium oleander      1.000     0.900     0.947        20
+Lagerstroemia indica      1.000     0.833     0.909        18
+   Citrus reticulata      0.882     0.882     0.882        17
+
+            accuracy                          0.901        91
+           macro avg      0.918     0.902     0.903        91
+        weighted avg      0.924     0.901     0.905        91
+
+=== HOG + k-NN ===
+                      precision    recall  f1-score   support
+
+       Ginkgo biloba      1.000     1.000     1.000        19
+       Acer palmatum      1.000     0.941     0.970        17
+     Nerium oleander      1.000     1.000     1.000        20
+Lagerstroemia indica      0.947     1.000     0.973        18
+   Citrus reticulata      1.000     1.000     1.000        17
+
+            accuracy                          0.989        91
+           macro avg      0.989     0.988     0.989        91
+        weighted avg      0.990     0.989     0.989        91
+
+=== Hu + SVM ===
+                      precision    recall  f1-score   support
+
+       Ginkgo biloba      1.000     1.000     1.000        19
+       Acer palmatum      1.000     1.000     1.000        17
+     Nerium oleander      1.000     1.000     1.000        20
+Lagerstroemia indica      1.000     1.000     1.000        18
+   Citrus reticulata      1.000     1.000     1.000        17
+
+            accuracy                          1.000        91
+           macro avg      1.000     1.000     1.000        91
+        weighted avg      1.000     1.000     1.000        91
+
+=== Hu + Naive Bayes ===
+                      precision    recall  f1-score   support
+
+       Ginkgo biloba      0.905     1.000     0.950        19
+       Acer palmatum      1.000     1.000     1.000        17
+     Nerium oleander      1.000     1.000     1.000        20
+Lagerstroemia indica      1.000     1.000     1.000        18
+   Citrus reticulata      1.000     0.882     0.938        17
+
+            accuracy                          0.978        91
+           macro avg      0.981     0.976     0.978        91
+        weighted avg      0.980     0.978     0.978        91
+
+=== Hu + k-NN ===
+                      precision    recall  f1-score   support
+
+       Ginkgo biloba      0.944     0.895     0.919        19
+       Acer palmatum      1.000     1.000     1.000        17
+     Nerium oleander      1.000     1.000     1.000        20
+Lagerstroemia indica      0.895     0.944     0.919        18
+   Citrus reticulata      1.000     1.000     1.000        17
+
+            accuracy                          0.967        91
+           macro avg      0.968     0.968     0.968        91
+        weighted avg      0.968     0.967     0.967        91
+
+=== LBP + SVM ===
+                      precision    recall  f1-score   support
+
+       Ginkgo biloba      0.857     0.947     0.900        19
+       Acer palmatum      0.824     0.824     0.824        17
+     Nerium oleander      1.000     0.900     0.947        20
+Lagerstroemia indica      0.727     0.889     0.800        18
+   Citrus reticulata      0.923     0.706     0.800        17
+
+            accuracy                          0.857        91
+           macro avg      0.866     0.853     0.854        91
+        weighted avg      0.869     0.857     0.858        91
+
+=== LBP + Naive Bayes ===
+                      precision    recall  f1-score   support
+
+       Ginkgo biloba      0.850     0.895     0.872        19
+       Acer palmatum      0.722     0.765     0.743        17
+     Nerium oleander      1.000     0.900     0.947        20
+Lagerstroemia indica      0.609     0.778     0.683        18
+   Citrus reticulata      1.000     0.706     0.828        17
+
+            accuracy                          0.813        91
+           macro avg      0.836     0.809     0.815        91
+        weighted avg      0.839     0.813     0.819        91
+
+=== LBP + k-NN ===
+                      precision    recall  f1-score   support
+
+       Ginkgo biloba      0.810     0.895     0.850        19
+       Acer palmatum      0.778     0.824     0.800        17
+     Nerium oleander      1.000     0.900     0.947        20
+Lagerstroemia indica      0.571     0.667     0.615        18
+   Citrus reticulata      1.000     0.765     0.867        17
+
+            accuracy                          0.813        91
+           macro avg      0.832     0.810     0.816        91
+        weighted avg      0.834     0.813     0.819        91
+

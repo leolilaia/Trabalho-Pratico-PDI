@@ -1,0 +1,6 @@
+﻿Versão da base,SSIM médio,Acurácia no teste (%),Validação cruzada no treino (%),Média em 20 divisões (%),Comparada com (b) nas 20 divisões
+"(a) Originais, sem ruído",1.0000,98.9,95.7 ± 2.6,96.3 ± 1.9,"+1.3 pp; melhor em 14, empate em 3, pior em 3"
+"(b) Com ruído, sem filtro",0.3475,95.6,94.3 ± 3.2,95.0 ± 2.5,—
+(c) Com ruído + Média 7×7,0.8849,98.9,94.8 ± 3.1,96.5 ± 1.8,"+1.5 pp; melhor em 13, empate em 4, pior em 3"
+(c) Com ruído + Non-Local Means ← escolhido,0.9378,100.0,95.2 ± 3.4,96.7 ± 1.9,"+1.7 pp; melhor em 15, empate em 3, pior em 2"
+(c) Com ruído + Difusão anisotrópica,0.9207,100.0,94.3 ± 3.2,96.6 ± 1.7,"+1.6 pp; melhor em 16, empate em 0, pior em 4"

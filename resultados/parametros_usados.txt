@@ -1,0 +1,38 @@
+BASE DE DADOS
+  Flavia (Wu et al., 2007) – http://flavia.sourceforge.net
+  Ginkgo biloba: 62 imagens (arquivos 2424–2485)
+  Acer palmatum: 56 imagens (arquivos 1268–1323)
+  Nerium oleander: 66 imagens (arquivos 2547–2612)
+  Lagerstroemia indica: 61 imagens (arquivos 2486–2546)
+  Citrus reticulata: 56 imagens (arquivos 3566–3621)
+  Resolução original: {'1600×1200': 301} | formato JPEG
+  Pré-processamento: tons de cinza, borda com a cor do fundo até ficar quadrada, 256×256 px
+
+RUÍDO
+  Gaussiano aditivo, média 0, σ = 20 (escala 0–255), limitado a [0, 255], semente 42
+
+FILTROS
+  Média 7×7: janela 7×7
+  Non-Local Means: h = 18, patch 7×7, janela de busca 21×21
+  Difusão anisotrópica: 15 iterações, κ = 40, γ = 0.2, g = exp(−(|∇I|/κ)²)
+  Parâmetros de cada filtro = maior SSIM médio na calibração (opção --calibrar, 12 imagens por classe, tabela em resultados/calibracao_filtros.csv)
+  Escolhido: Non-Local Means. Non-Local Means teve o melhor resultado nas três métricas.
+
+SEGMENTAÇÃO
+  Otsu (THRESH_BINARY_INV) + abertura e fechamento com elipse 5×5 + maior contorno preenchido
+
+DESCRITORES (tamanho do vetor)
+  HOG: 1764 valores – folha recortada e redimensionada para 128×128, 9 orientações, células 16×16, blocos 2×2, norma L2-Hys
+  Hu: 7 valores – momentos da máscara, −sinal(h)·log10|h|
+  LBP: 10 valores – uniforme, P = 8, R = 1, histograma normalizado dentro da folha
+
+CLASSIFICAÇÃO
+  Divisão estratificada 70/30, random_state = 42: 210 imagens de treino, 91 de teste
+  StandardScaler ajustado só no treino (Pipeline do scikit-learn)
+  SVM: kernel RBF, C = 10, gamma = 'scale' | Naive Bayes gaussiano | k-NN: k = 5
+  Melhor combinação (salva em modelo/modelo_final.joblib): Hu + SVM
+
+ROBUSTEZ (análise complementar)
+  20 divisões estratificadas 70/30 (StratifiedShuffleSplit, random_state = 42; a primeira é a divisão acima), com treino e normalização refeitos em cada uma
+  Validação cruzada estratificada de 5 partes dentro do treino
+  Condições diferentes das do treino: imagens de teste giradas 90° e 180°, espelhadas e sem ruído (caminho de uma imagem nova), classificadas pelos modelos com SVM
